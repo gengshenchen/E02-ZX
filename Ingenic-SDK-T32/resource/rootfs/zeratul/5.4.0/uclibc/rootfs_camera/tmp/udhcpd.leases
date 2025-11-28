@@ -1,0 +1,4 @@
+nameserver 192.168.200.1
+nameserver 192.168.1.1
+nameserver 8.8.8.8
+nameserver 114.114.114.114

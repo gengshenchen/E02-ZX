@@ -1,0 +1,17 @@
+#If there is only one camera in the device, for example, paired with GC2063.
+./configure --soc=PRJ007ZN --flash=NOR --sensor0=gc2063 --sensor_num=1 --i2c_num=1
+
+#If there is only one camera in the device, for example, paired with GC2063.GC2063s1
+./configure --soc=PRJ007ZN --flash=NOR --sensor0=gc2063 --sensor1=gc2063s1 --sensor_num=2 --i2c_num=1
+
+#If you need multiple effect IQ, such as gc2063 corresponding to gc2063-RRJ007-1.bin, gc2063-RRJ007-2.bin, gc2063-RRJ007-3.bin, gc2063-RRJ007-4.bin, you can specify them like this.
+./configure --soc=PRJ007ZN --flash=NOR --sensor0=gc2063 --sensor_num=1 --i2c_num=1 --s0iq0=gc2063-RRJ007-1.bin --s0iq1=gc2063-RRJ007-2.bin --s0iq2=gc2063-RRJ007-3.bin --s0iq3=gc2063-RRJ007-4.bin
+
+#If there are 3 cameras in the device, and they are all gc2063, then the sequence should be gc2063, gc2063s1, gc2063s2
+#gc2063 is the first camera, gc2063s1 is the second camera, gc2063s2 is the third camera is the fourth camera.
+
+./configure --soc=PRJ007ZN --flash=NOR -sensor0=gc2063 -sensor1=gc2063s1 -sensor2=gc2063s2 --sensor_num=3 --i2c_num=2
+
+#If there are 4 cameras in the device, and they are all gc2063, then the sequence should be gc2063, gc2063s1, gc2063s2, gc2063s3.
+#gc2063 is the first camera, gc2063s1 is the second camera, gc2063s2 is the third camera, and gc2063s3 is the fourth camera.
+./configure --soc=PRJ007ZN --flash=NOR -sensor0=gc2063 -sensor1=gc2063s1 -sensor2=gc2063s2  -sensor3=gc2063s3 --sensor_num=4 --i2c_num=2

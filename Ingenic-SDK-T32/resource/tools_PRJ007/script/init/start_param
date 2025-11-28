@@ -1,0 +1,191 @@
+sensor:cv2003
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot 1 --fps=30 --dm=1
+
+sensor:cv4003
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot 0 --fps=30 --dm=1
+
+sensor:cv8001
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1 ivdc_mem_line=1512
+carrier_server_param:--nrvbs 2 --sboot 1 --fps=20 --dm=1
+
+sensor:gc2063
+isp_param:clk_name=mpll isp_clk=200000000
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30
+
+sensor:gc2083
+isp_param:clk_name=mpll isp_clk=200000000
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30
+
+sensor:gc3003
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:gc4023
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:gc4023yh
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:gc4653
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:gc5613
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot 0 --fps=25 --dm=1
+
+sensor:gc5603
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:gc8613
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1 ivdc_mem_line=1512
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:gc8613a
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1 ivdc_mem_line=1512
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:imx415
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1 ivdc_mem_line=1512
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:jxk06
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:jxk306p
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:jxk347p
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:jxk362p
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1 ivdc_mem_line=1512
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:mis40c1
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:os02g10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:os02h10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:os02k10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:os03a10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:os04d10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:os04l10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:os05l10
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:os06a10
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:ov2740
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc200ai
+isp_param:clk_name=mpll isp_clk=200000000
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30
+
+sensor:sc231hai
+isp_param:clk_name=mpll isp_clk=200000000
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30
+
+sensor:sc2337p
+isp_param:clk_name=mpll isp_clk=200000000
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25
+
+sensor:sc2356
+isp_param:clk_name=mpll isp_clk=200000000
+carrier_server_param:--nrvbs 2 --sboot=1 --fps=25
+
+sensor:sc301iot
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc3332p
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=1 --fps=30 --dm=1
+
+sensor:sc3336
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc3336p
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc431hai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc401ai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc4336
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc4336p
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc450ai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc500ai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:sc501ai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=25 --dm=1
+
+sensor:sc5336
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:sc535hai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=1 --fps=20 --dm=1
+
+sensor:sc630ai
+isp_param:clk_name=mpll isp_clk=200000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=30 --dm=1
+
+sensor:sc635hai
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
+
+sensor:sc8238
+isp_param:clk_name=mpll isp_clk=220000000 direct_mode=1 ivdc_mem_line=1512
+carrier_server_param:--nrvbs 2 --sboot=0 --fps=20 --dm=1
