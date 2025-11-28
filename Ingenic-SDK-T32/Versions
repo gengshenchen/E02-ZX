@@ -1,0 +1,8 @@
+lib: ga6f2636
+uboot: g70947ff
+kernel-3.10.14: g6768a97
+kernel-4.4.94: gd406c33
+busybox: gf42c3e5
+drivers: g9f9d443
+doc: g0e7848f
+prebuilt: g72b4670

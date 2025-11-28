@@ -1,0 +1,2 @@
+/mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/isp-PRJ007/tx-isp-PRJ007/tx-isp-PRJ007.ko
+/mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/isp-PRJ007/tx-isp-PRJ007/libPRJ007-firmware.a /mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/isp-PRJ007/tx-isp-PRJ007/tx-isp-funcs.o /mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/isp-PRJ007/tx-isp-PRJ007/tx-isp-module.o

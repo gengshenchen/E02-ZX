@@ -1,0 +1,10 @@
+#!/bin/sh
+
+#insmod /lib/modules/usbcore.ko
+
+insmod /lib/modules/usb_f_mass_storage.ko
+insmod /lib/modules/u_serial.ko
+insmod /lib/modules/libcomposite.ko
+insmod /lib/modules/g_mass_storage.ko file=/dev/mmcblk0p1 stall=0 removable=1
+
+

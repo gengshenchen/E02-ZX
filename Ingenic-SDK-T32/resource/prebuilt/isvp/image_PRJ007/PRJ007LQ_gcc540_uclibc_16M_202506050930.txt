@@ -1,0 +1,4 @@
+gcc_version: gcc version 5.4.0 (Ingenic r3.3.7.mxu2.cve-gcc540 memcpy memset memcmp memmove strcpy strlen only on mxu2 simd core and uclibc CVE-2021-43523 fix03. 2025.05-08)
+uboot_model: PRJ007_LQ
+roofs_libc : uclibc
+driver :  audio  sensor_gc2063_PRJ007  sensor_gc2063s1_PRJ007  sensor_gc2063s2_PRJ007  sensor_gc2063s3_PRJ007  sensor_gc5613_PRJ007  sensor_gc5613s1_PRJ007  sensor_gc5613s2_PRJ007  sensor_gc5613s3_PRJ007  sensor_gc8613a_PRJ007  sensor_sc3336_PRJ007  sinfo  tx-isp-PRJ007

@@ -1,0 +1,1 @@
+cmd_/mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/sensors-PRJ007/imx219/sensor_imx219_PRJ007.o := mips-linux-gnu-ld -m elf32ltsmip  -r -o /mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/sensors-PRJ007/imx219/sensor_imx219_PRJ007.o /mnt/hwork/yr/t32-zx-new-4.4.94/Ingenic-SDK-T32/opensource/drivers/sensors-PRJ007/imx219/imx219.o 
